@@ -1,8 +1,8 @@
-# 👋 Hi, I'm Touria
+# 👋 Hi, I'm Touriya
 
 💻 Web Developer (TP DWWM - Bac+2)  
 🔍 QA Tester (Manual & Automation Learning)  
-🔐 Future DevSecOps Engineer  
+ 
 
 ---
 
